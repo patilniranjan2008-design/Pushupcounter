@@ -2,7 +2,7 @@
 📌 Overview
 The Push-Up Counter is a real-time computer vision application built using Python, OpenCV, and MediaPipe Pose. It automatically counts push-ups by analyzing body movements and tracking key body landmarks through a camera.
 
-The system uses elbow angle calculation and hip position monitoring to identify push-up movements and determine when a repetition is completed.
+The system uses elbow angle calculation and hip position monitoring to identify push up movements and determine when a repetition is completed.
 
 This project demonstrates how computer vision and pose estimation can be applied to fitness tracking without requiring wearable devices.
 
